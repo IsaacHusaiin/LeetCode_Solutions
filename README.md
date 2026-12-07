@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0018-4sum) |
 | [0039-combination-sum](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0039-combination-sum) |
 | [0049-group-anagrams](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0219-contains-duplicate-ii) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 ## Backtracking
 |  |
 | ------- |
