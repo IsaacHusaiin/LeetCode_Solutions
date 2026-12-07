@@ -1,6 +1,10 @@
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-        anag = defaultdict(list)
+        groups = {}
         for s in strs:
-            anag[tuple(sorted(s))].append(s)
-        return list(anag.values())
+            sorted_s ="".join(sorted(s))
+            if sorted_s not in groups:
+                groups[sorted_s]=[]
+            groups[sorted_s].append(s)
+        return list(groups.values())
+    
