@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0012-integer-to-roman) |
+| [0189-rotate-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0189-rotate-array) |
 ## String
 |  |
 | ------- |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
 | ------- |
