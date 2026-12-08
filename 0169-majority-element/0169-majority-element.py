@@ -1,11 +1,14 @@
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
-        
-        counts = {}
+        count = 0 
+        candidate = 0  
 
-        for num in nums :
-            counts[num] = counts.get(num,0) +1 
+        for num in nums:
+            if count == 0:
+                candidate = num
+            if num == candidate:
+                count +=1 
+            else :
+                count -=1 
+        return candidate
 
-        for num , c in counts.items():
-            if c > len(nums)/ 2:
-                return num 
