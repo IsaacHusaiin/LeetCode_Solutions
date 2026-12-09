@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0238-product-of-array-except-self](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0380-insert-delete-getrandom-o1) |
@@ -183,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
