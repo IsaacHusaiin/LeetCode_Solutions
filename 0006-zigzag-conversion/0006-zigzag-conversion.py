@@ -11,7 +11,8 @@ class Solution:
                 direction = 1
             elif cur_row == numRows - 1:
                 direction = -1
-            cur_row += direction
+            cur_row+=direction
+        
         return ''.join(rows)
 
 
