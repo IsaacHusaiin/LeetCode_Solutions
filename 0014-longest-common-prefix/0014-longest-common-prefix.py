@@ -1,16 +1,14 @@
 class Solution:
     def longestCommonPrefix(self, strs: List[str]) -> str:
-        if not strs: 
+        if not str: 
             return ""
-
         strs.sort()
-        first=strs[0]
-        last=strs[-1]
-        prefix=""
+        first_word = strs[0]
+        last_word= strs[-1]
+        prefix =""
 
-        for i in range(min(len(first),len(last))):
-            if first[i]!= last[i]:
+        for s in range(min(len(first_word),len(last_word))):
+            if first_word[s] != last_word[s]:
                 break
-            prefix +=first[i]
+            prefix+=first_word[s]
         return prefix
-
