@@ -4,7 +4,7 @@ class Solution:
             return s
         rows = [''] * numRows
         cur_row = 0
-        direction = 1  
+        
         for ch in s:
             rows[cur_row] += ch
             if cur_row == 0:
