@@ -13,7 +13,7 @@ class Solution:
                 if board[i][j] == 1 and (live < 2 or live > 3):
                     board[i][j] = 2   
                 elif board[i][j] == 0 and live == 3:
-                    board[i][j] = -1   # dead -> alive
+                    board[i][j] = -1   
       
         for i in range(rows):
             for j in range(cols):
