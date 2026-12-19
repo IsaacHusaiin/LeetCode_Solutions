@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0055-jump-game) |
 | [0068-text-justification](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0068-text-justification) |
+| [0073-set-matrix-zeroes](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
@@ -263,4 +265,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/IsaacHusaiin/LeetCode_Solutions/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
