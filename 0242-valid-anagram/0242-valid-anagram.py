@@ -1,14 +1,12 @@
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        if len(s) != len(t):
-            return False 
-        counts_s = {}
-        counts_t ={}
+        if len(s)!= len(t):
+            return False
+        count_chars_s ={}
+        count_chars_t={}
+
         for char in s:
-            counts_s[char]  = counts_s.get(char,0)+1
+            count_chars_s[char] = count_chars_s.get(char,0)+1
         for char in t:
-            counts_t[char]  = counts_t.get(char,0)+1
-        return counts_s == counts_t
-
-            
-
+            count_chars_t[char] = count_chars_t.get(char,0)+1
+        return count_chars_s == count_chars_t
