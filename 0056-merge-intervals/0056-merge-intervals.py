@@ -1,7 +1,7 @@
 class Solution:
     def merge(self, intervals: list[list[int]]) -> list[list[int]]:
         if not intervals: 
-            return 0
+            return []
 
         intervals.sort(key=lambda x: x[0])
         merged = [intervals[0]]
