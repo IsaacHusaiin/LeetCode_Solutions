@@ -9,19 +9,32 @@ class Node:
 
 class Solution:
     def copyRandomList(self, head: 'Optional[Node]') -> 'Optional[Node]':
-        og_to_copy = {None:None}
+        
 
         cur = head 
         while cur:
-            og_to_copy[cur] = Node(cur.val)
-            cur= cur.next
-        cur = head
-        while cur:
-            copy = og_to_copy[cur]
-            copy.next = og_to_copy[cur.next]
-            copy.random =og_to_copy[cur.random]
-            cur = cur.next
+            copy = Node(cur.val)
+            copy.next = cur.next
+            cur.next =copy
+            cur=copy.next
 
-        return og_to_copy[head]
+        cur=head
+        while cur:
+            if cur.random: 
+                cur.next.random = cur.random.next
+            cur=cur.next.next
+
+        dummy = Node(0)
+        tail = dummy
+        cur= head
+        while cur:
+            copy =cur.next
+            cur.next = copy.next
+            tail.next = copy
+            tail = copy
+            cur= cur.next
+        return dummy.next
+
+
 
 
